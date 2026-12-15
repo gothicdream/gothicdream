@@ -1,5 +1,23 @@
 # 💫 About Me:
-Hi, this is abhishek, im a software developer at galactic client services
+I'm a Software Developer passionate about Generative AI, Large Language Models (LLMs), and Intelligent Automation. I enjoy building scalable applications, experimenting with emerging AI technologies, and turning complex problems into practical solutions.
+
+    🧠 Exploring LLMs, Transformer Architecture, and Deep Learning.
+
+    🤖 Building AI Agents, RAG pipelines, and intelligent automation systems.
+
+    🚀 Interested in developing AI models from scratch and understanding their underlying architecture.
+
+    ⚙️ Passionate about software architecture, backend development, and scalable systems.
+
+    🔬 Constantly experimenting with new technologies and improving my technical expertise.
+
+    🤝 Open to collaborating on AI/ML and innovative open-source projects.
+
+Currently Learning: PyTorch, Advanced RAG, Agentic AI, Transformer Architecture, and LLM Fine-tuning.
+
+My Goal: To bridge the gap between artificial intelligence and real-world software solutions.
+
+    Don't just use AI. Understand it, build it, and push its boundaries.
 
 
 ## 🌐 Socials:
