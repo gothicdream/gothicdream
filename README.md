@@ -148,17 +148,6 @@ My current learning direction is to go deeper into **how AI systems work**, not 
 
 </div>
 
-<!-- SNAKE_SECTION_START -->
-## 🐍 Contribution snake
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gothicdream/gothicdream/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gothicdream/gothicdream/output/github-snake.svg" />
-  <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/gothicdream/gothicdream/output/github-snake.svg" width="100%" />
-</picture>
-</div>
-<!-- SNAKE_SECTION_END -->
 
 ## 🤝 Connect with me
 
